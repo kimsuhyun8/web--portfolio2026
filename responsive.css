@@ -1,0 +1,37 @@
+@media (max-width : 767px) {
+
+    .hero {
+        height: 90vh;
+    }
+
+    .eyebrow {
+        padding: 0 30px;
+    }
+
+    .eyebrow p {
+        font-size: 14px;
+    }
+
+    .title h1 {
+        font-size: 80px;
+    }
+    
+    .item1 {
+        transform: scale(0.7);
+        top: 32%;
+    }
+
+    .item2 {
+        right: 0;
+        transform: scale(0.7);
+        bottom: 0;
+    }
+
+    .about-inner {
+        padding: 0 30px;
+    }
+
+    .sub-title h2{
+        font-size: 40px;
+    }
+}

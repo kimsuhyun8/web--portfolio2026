@@ -1,0 +1,29 @@
+* {
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    list-style: none;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+    font-family: 'Noto Sans KR', 'Pretendard', sans-serif;
+}
+
+p {
+    letter-spacing: -0.03em;
+}
+
+img {
+    -webkit-user-drag: none;
+}
+
+button {
+    border: none;
+}
+
+:root {
+    --mycolor : #ffa15e;
+}
