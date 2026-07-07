@@ -423,9 +423,12 @@ nav a:last-child:hover {
     transform: translateY(0px);
 }
 
-.info-desc p {
+.info-desc p, .records ul li {
+    color: #2c2c2c;
+    font-size: 16px;
+    font-weight: 400;
     letter-spacing: -0.012em;
-    line-height: 1.3em;
+    line-height: 1.6;
 }
 
 .records {
@@ -497,7 +500,7 @@ nav a:last-child:hover {
     padding: 20px;
     display: grid;
     grid-template-columns: repeat(4, 1fr);
-    grid-template-rows: repeat(2, 1fr);
+    grid-template-rows: auto;
     gap: 16px;
     grid-template-areas: 
     "ux-ui interaction interaction tools"
@@ -659,6 +662,10 @@ nav a:last-child:hover {
     flex-direction: row-reverse;
 }
 
+.project-text {
+    width: 350px;
+}
+
 .project-number h3 {
     font-family: "Tiny5", sans-serif;
     font-size: 96px;
@@ -706,7 +713,7 @@ nav a:last-child:hover {
 }
 
 .project-btn {
-    height: 55px;
+    height: 56px;
     display: flex;
     gap: 16px;
     margin-top: 32px;
@@ -731,7 +738,7 @@ nav a:last-child:hover {
     align-items: center;
     justify-content: center;
     font-size: 16px;
-    font-weight: 700;
+    font-weight: 800;
 }
 
 .original {
@@ -763,8 +770,9 @@ nav a:last-child:hover {
 }
 
 .project-visual img {
-    height: 105%;
-    margin-left: -10px;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
 }
 
 .line {
