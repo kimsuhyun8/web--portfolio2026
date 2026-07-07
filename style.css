@@ -845,9 +845,13 @@ nav a:last-child:hover {
     margin-top: 40px;
 }
 
-.contact-btn a {
+.contact-btn {
+    position: relative;
     display: inline-block;
-    background-color: #FFC001;
+}
+
+.contact-btn button {
+    background-color: #fFC001;
     color: #222;
     font-size: 24px;
     border-radius: 32px;
@@ -857,9 +861,11 @@ nav a:last-child:hover {
     position: relative;
     overflow: hidden;
     z-index: 10;
+    border: none;
+    cursor: pointer;
 }
 
-.contact-btn a::after {
+.contact-btn button::after {
     content: "";
     width: 40px;
     height: 40px;
@@ -873,15 +879,46 @@ nav a:last-child:hover {
     transition: all 300ms ease;
 }
 
-.contact-btn a:hover {
+.contact-btn button:hover {
     color: #fff;
     background-color: rgb(85, 47, 235);
-    /* background-color: tomato;
-    animation: contact-btn 400ms forwards ease-in-out; */
 }
 
-.contact-btn a:hover::after {
+.contact-btn button:hover::after {
     transform: scale(10);
+}
+
+.copied-toast {
+    position: absolute;
+    bottom: 0; 
+    left: 50%;
+    transform: translateX(-50%) translateY(0);
+    background: #222;
+    color: #fff;
+    font-size: 14px;
+    font-weight: normal;
+    padding: 6px 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    opacity: 0;
+    pointer-events: none;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    z-index: 20; 
+}
+
+/* 활성화되었을 때 위로 살짝 떠오르는 효과 */
+.copied-toast.active {
+    opacity: .8;
+    transform: translateX(-50%) translateY(-45px); /* active일 때 버튼 위쪽으로 슝 이동 */
+}
+
+/* 라이트 모드 대응 */
+body.light .copied-toast {
+    background: #fff;
+    color: #222;
+    border: 1px solid #ddd;
 }
 
 /* 

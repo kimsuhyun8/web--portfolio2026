@@ -167,3 +167,29 @@ function scrollHandler() {
 }
 
 window.addEventListener('scroll', scrollHandler);
+
+
+//contact 
+
+const emailBtn = document.getElementById('copy-email');
+const toastMsg = document.querySelector('.copied-toast');
+
+if (emailBtn && toastMsg) {
+    emailBtn.addEventListener('click', () => {
+        // 1. 복사할 이메일 텍스트 가져오기 (공백 및 팝업 텍스트 제거)
+        const emailText = emailBtn.textContent.replace('복사완료!', '').trim();
+
+        // 2. 클립보드에 복사 수행
+        navigator.clipboard.writeText(emailText).then(() => {
+            // 3. 복사 성공 시 토스트 팝업 띄우기
+            toastMsg.classList.add('active');
+
+            // 4. 1초 후에 사라지게 하기
+            setTimeout(() => {
+                toastMsg.classList.remove('active');
+            }, 1000);
+        }).catch(err => {
+            console.error('복사 실패했습니다.', err);
+        });
+    });
+}
