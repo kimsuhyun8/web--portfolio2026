@@ -3,7 +3,7 @@ body {
     transition: all 0.3s ;
 }
 
-
+.m-br {display: none;}
 
 /* drak mode < - > light mode  */
 
@@ -45,7 +45,8 @@ body.light path {fill: #494949}
 body.light .dino path,
 body.light .line1 {stroke: #494949; fill: none;}
 body.light .title h1.typing-text {border-color: #222;}
-
+body.light nav a path {stroke: #222; fill: none;}
+body.light nav a:nth-child(2) path {fill: #222;stroke: none;}
 
 /* header */
 
@@ -151,6 +152,8 @@ nav a {
     line-height: 16px;
     position: relative;
 }
+
+nav a svg {display: none;}
 
 nav a:not(:last-child)::after {
     content: "";
@@ -494,8 +497,8 @@ nav a:last-child:hover {
 }
 
 .skill-grid {
-    max-width: 1200px;
-    max-height: 600px;
+    width: 100%;
+    aspect-ratio: 2 / 1;
     margin-top: 50px;
     padding: 20px;
     display: grid;

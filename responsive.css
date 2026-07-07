@@ -1,5 +1,19 @@
 @media (max-width : 767px) {
 
+    .m-br{display: block;}
+
+    nav {gap: 24px; justify-content: center;}
+    nav a svg {display: block;}
+    nav a:not(:last-child) {
+        display: flex;
+        align-items: center;
+        text-indent: -9999px;
+        
+    }
+    nav a:not(:last-child)::after {
+        bottom: -29px;
+    }
+
     .hero {
         height: 90vh;
     }
