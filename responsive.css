@@ -1,6 +1,25 @@
+/* tablet */
+
+@media (max-width : 1200px) {
+    .contact-inner {
+        padding: 0 30px;
+        width: 100%;
+    }
+
+    .contact-box {
+        width: 90%;
+    }
+}
+
+/* mobile */
+
 @media (max-width : 767px) {
 
     .m-br{display: block;}
+
+    .header-inner {
+        justify-content: flex-start;
+    }
 
     nav {gap: 24px; justify-content: center;}
     nav a svg {display: block;}
@@ -14,11 +33,37 @@
         bottom: -29px;
     }
 
+    nav a:last-child {
+        display: none;
+    }
+
+    .bark-light {
+        position: static;
+        margin-left: auto;
+    }
+
+    .toggle-switch {
+        width: 20px;
+        border-width: 5px;
+        border-color: #7B68EE;
+    }
+
+    .toggle-button {
+        left: 0;
+    }
+
+    #toggle:checked + .toggle-switch {
+        border-color: #87CEFA;
+    }
+
+
+    /* hero */
+
     .hero {
         height: 90vh;
     }
 
-    .eyebrow {
+    .hero {
         padding: 0 30px;
     }
 
@@ -27,30 +72,49 @@
     }
 
     .title h1.typing-text {
-        font-size: 80px;
+        font-size: 54px;
+    }
+
+    @keyframes typing {
+        from {
+            width: 0;
+        }
+        to {
+            width: 350px;
+        }
     }
     
     .item1 {
-        transform: scale(0.6);
+        transform: scale(0.4);
         top: 32%;
+        left: -10%;
     }
 
     .item2 {
         right: 0;
-        transform: scale(0.7);
+        transform: scale(0.6);
         bottom: 0;
     }
 
+    .star {
+        right: -30%;
+    }
+
+    .cloud {
+        left: -50%;
+        bottom: 20%;
+    }
+
     @keyframes star {
-        0%{transform: translateY(0px) scale(0.8);}
-        50%{transform: translateY(-10px) scale(0.8);}
-        100%{transform: translateY(0px) scale(0.8);}
+        0%{transform: translateY(0px) scale(0.6);}
+        50%{transform: translateY(-10px) scale(0.6);}
+        100%{transform: translateY(0px) scale(0.6);}
     }
 
     @keyframes cloud {
-        0%{transform: translateY(0px) rotate(-9deg) scale(0.8);}
-        50%{transform: translateY(20px) rotate(-9deg) scale(0.8);}
-        100%{transform: translateY(0px) rotate(-9deg) scale(0.8);}
+        0%{transform: translateY(0px) rotate(-9deg) scale(0.7);}
+        50%{transform: translateY(20px) rotate(-9deg) scale(0.7);}
+        100%{transform: translateY(0px) rotate(-9deg) scale(0.7);}
     }
 
     
@@ -64,6 +128,10 @@
         padding: 0 30px 150px;
     }
 
+    .skill-title {
+        padding-top: 50px;
+    }
+
     .sub-title h2{
         font-size: 40px;
     }
@@ -72,13 +140,30 @@
         flex-direction: column;
     }
 
+    .tumb {
+        width: 40%;
+    }
+
+    .tumb img {
+        width: 100%;
+    }
+
     .info {
         flex-direction: row;
         align-items: center;
     }
 
+    .icon {
+        margin-top: 20px;
+    }
+
     .records {
+        gap: 32px;
         margin-top: 40px;
+    }
+
+    .records ul li {
+        font-size: 14px;
     }
 
     
@@ -86,11 +171,15 @@
 
     .skills {
         height: auto;
-        padding: 80px 0;
+        padding: 30px 0;
     }
 
     .skills-inner {
         padding: 0 20px;
+    }
+
+    .skills-warp {
+        gap: 0;
     }
 
     .skill-grid {
@@ -104,22 +193,22 @@
         "ux-ui interaction"
         "responsive publishing"
         "tools tools";
-        margin-bottom: 100px;
+        margin-bottom: 50px;
     }
 
     .grid-item {
-        min-width: 0;             /* 내용물 때문에 박스가 늘어나는 것 방지 */
-        width: 100% !important;   /* 무조건 그리드가 지정한 너비에 맞춤 */
+        min-width: 0;             
+        width: 100% !important; 
         height: auto !important;
         padding: 24px !important;
         aspect-ratio: 1/1;
-        box-sizing: border-box;   /* 패딩이 너비를 터트리지 않도록 포함 */
+        box-sizing: border-box; 
         overflow: hidden;
     }
 
     .grid-item h3 {
-        font-size: 36px !important;  /* 글자 크기 모바일용으로 축소 */
-        word-break: break-all;       /* 영문 단어가 길어도 박스 끝에서 줄바꿈 */
+        font-size: 36px !important; 
+        word-break: break-all; 
         white-space: nowrap;
     }
 
@@ -135,16 +224,26 @@
         font-size: 24px;
     }
 
-    .orange {
-        left: 10%;
-        bottom: 4.5%;
+    .orange, .dino {
+        display: none;
+    }
+
+
+    /* marquee */
+
+    .marquee {
+        height: 48px;
+    }
+
+    .track span {
+        font-size: 24px;
     }
 
 
     /* project */
 
     .project {
-        margin-top: 50px;
+        margin-top: 30px;
     }
 
     .project-inner {
@@ -155,12 +254,18 @@
         margin-top: 50px;
     }
 
-    .project1 {
-        margin-bottom: 100px;
+    .project1{
+        flex-direction: column;
+        position: relative;
+        margin-bottom: 150px;
+    }
+
+    .project1.even {
+        flex-direction: column;
     }
 
     .project-text, .even .project-text  {
-        width: 45%;
+        width: 100%;
     }
 
     .project-number h3 {
@@ -179,11 +284,11 @@
     }
     .project-tag p {
         font-size: 16px;
-        margin-top: 40px;
+        margin-top: 24px;
     }
 
     .act {
-        gap: 8px;
+        gap: 16px;
     }
 
     .even .view-project {
@@ -191,23 +296,32 @@
     }
 
     .project-visual, .even .project-visual {
-        width: 50%;
+        margin-top: 24px;
+        width: 100%;
     }
 
     .project-visual img {
+        width: 100%;
         height: 100%;
         object-fit: cover;
     }
 
+    .project-btn {
+        width: 100%;
+        position: absolute;
+        bottom: -13%;
+    }
+
     .line {
-        top: -8%;
-        transform: translate(-50%) scale(0.75);
+        display: none;
     }
 
     /* contact */
 
     .contact {
-        height: 650px;
+        height: auto;
+        margin-top: 80px;
+        margin-bottom: 100px;
     }
 
     .contact-inner {
@@ -216,9 +330,9 @@
     }
 
     .contact-box {
-        width: 90%;
         height: auto;
-        aspect-ratio: 1/0.7;
+        aspect-ratio: 1/0.8;
+        padding: 30px 20px;
     }
 
     .contact-box span {
@@ -226,21 +340,28 @@
     }
 
     .contact-box h2 {
-        font-size: 32px;
+        font-size: 28px;
+        text-align: center;
     }
 
     .contact-box p {
+        font-size: 16px;
         margin-top: 32px;
     }
 
     .contact-btn button {
         margin-top: 40px;
-        font-size: 20px;
+        font-size: 16px;
     }
 
     .contact-box::after {
-        width: 180px;
-        height: 180px;
+        width: 160px;
+        height: 160px;
+    }
+    
+
+    .copied-toast.active {
+        transform: translateX(-50%) translateY(-25px);
     }
 
     /* footer */

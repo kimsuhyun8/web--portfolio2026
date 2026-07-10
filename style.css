@@ -388,6 +388,32 @@ nav a:last-child:hover {
     margin-right: 10px;
 }
 
+.icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    margin-top: 10px;
+}
+
+.icon a {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+    box-shadow: inset 0 4px 8px rgba(255, 255, 255, 0.7);
+}
+
+.icon a:hover {
+    transform: translateY(-3px);
+}
+
+.icon a img {
+    width: 100%;
+}
+
 .about-text {
     display: flex;
     flex-direction: column;
@@ -488,11 +514,11 @@ nav a:last-child:hover {
     gap: 60px;
 }
 
-.about-title {
+.skill-title {
     padding-top: 150px;
 }
 
-.about-title h2 {
+.skill-title h2 {
     color: #faf9f6;
 }
 
@@ -658,6 +684,7 @@ nav a:last-child:hover {
     display: flex;
     color: #ffffffd5;
     justify-content: space-between;
+    gap: 16px;
     margin-bottom: 200px;
 }
 
@@ -860,6 +887,7 @@ nav a:last-child:hover {
     position: relative;
     display: inline-block;
 }
+
 
 .contact-btn button {
     background-color: #fFC001;
