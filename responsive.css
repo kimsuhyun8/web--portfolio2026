@@ -218,6 +218,21 @@
 
     .tools {
         aspect-ratio: 1/0.5;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .tools-items {
+        display: flex;
+        gap: 16px;
+        position: static;
+        justify-content: space-between;
+    }
+
+    .tools-items img {
+        position: static;
+        width: 14%;
+        transform: none !important;
     }
 
     .interaction, .responsive {
@@ -280,10 +295,10 @@
         font-size: 24px;
     }
     .project-tag h3 {
-        font-size: 38px;
+        font-size: 32px;
     }
     .project-tag p {
-        font-size: 16px;
+        font-size: 14px;
         margin-top: 24px;
     }
 
@@ -291,8 +306,12 @@
         gap: 16px;
     }
 
-    .even .view-project {
-        font-size: 18px;
+    .act span {
+        font-size: 13px;
+    }
+
+    .even .view-project, .view-project, .original {
+        font-size: 14px;
     }
 
     .project-visual, .even .project-visual {
@@ -317,6 +336,8 @@
         display: none;
     }
 
+    .project-items {display: none;}
+
     /* contact */
 
     .contact {
@@ -337,17 +358,19 @@
     }
 
     .contact-box span {
-        font-size: 16px;
+        font-size: 14px;
     }
 
     .contact-box h2 {
-        font-size: 28px;
+        font-size: 24px;
         text-align: center;
+        white-space: nowrap;
     }
 
     .contact-box p {
-        font-size: 16px;
+        font-size: 14px;
         margin-top: 32px;
+        white-space: nowrap;
     }
 
     .contact-btn button {
@@ -359,11 +382,24 @@
         width: 160px;
         height: 160px;
     }
-    
 
     .copied-toast.active {
         transform: translateX(-50%) translateY(-25px);
     }
+
+    .contact-items .globe {
+        width: 35%;
+        top: 3%;
+        right: -10%;
+        transform: scale(0.8) rotate(10deg);
+    }
+
+    .contact-items .name-tag {
+        width: 30%;
+        left: -6%;
+        transform: scale(0.9) rotate(-7deg);
+    }
+
 
     /* footer */
 

@@ -42,11 +42,13 @@ body.light .contact-box {
     z-index: 5;
 }
 body.light .project .project-number h3, body.light .skill-title h2  {color :#494949;}
-body.light path {fill: #494949}
 body.light .dino path,
 body.light .line1 {stroke: #494949; fill: none;}
 body.light .title h1.typing-text {border-color: #222;}
-body.light nav a path {stroke: #222; fill: none;}
+body.light nav a path, 
+body.light .mini1 path, 
+body.light .mini2 path,
+body.light .mini3 path {stroke: #222; fill: none;}
 body.light nav a:nth-child(2) path {fill: #222;stroke: none;}
 
 /* header */
@@ -599,7 +601,58 @@ nav a:last-child:hover {
     color: #000;
     font-family: "NATS", sans-serif;
     font-size: 32px;
+    position: relative;
 }
+
+.tools-items {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+}
+
+.tools-items img {
+    position: absolute;
+    width: 37%;
+    height: auto;
+}
+
+.tools-items img:first-child {
+    top: 10%;
+    left: 3%;
+    transform: rotate(-6deg);
+}
+
+.tools-items img:nth-child(2) {
+    top: 13%;
+    left: 45%;
+    transform: rotate(6deg);
+}
+
+.tools-items img:nth-child(3) {
+    top: 31%;
+    left: 38%;
+    transform: translateX(-50%) rotate(9.5deg);
+}
+
+.tools-items img:nth-child(4) {
+    top: 52%;
+    right: 15%;
+    transform: rotate(-7.5deg);
+}
+
+.tools-items img:nth-child(5) {
+    top: 52%;
+    left: 0;
+    transform: rotate(-19deg);
+}
+
+.tools-items img:last-child {
+    bottom: 8%;
+    left: 22%;
+    transform: rotate(9.5deg);
+}
+
+
 
 /* matter */
 
@@ -687,6 +740,7 @@ nav a:last-child:hover {
     justify-content: space-between;
     gap: 32px;
     margin-bottom: 200px;
+    position: relative;
 }
 
 .project1.even {
@@ -806,6 +860,27 @@ nav a:last-child:hover {
     object-fit: cover;
 }
 
+.project-items svg {
+    position: absolute;
+}
+
+.project-items .mini1 {
+    top: -8%;
+    right: -2%;
+}
+
+.project-items .mini2 {
+    bottom: -28%;
+    left: 13%;
+}
+
+.project-items .mini3 {
+    top: -5%;
+    right: -3%;
+    transform: rotate(10deg);
+}
+
+
 .line {
     position: absolute;
     z-index: -1;
@@ -830,7 +905,7 @@ nav a:last-child:hover {
     display: flex;
     align-items: center;
     justify-content: center;
-    margin-bottom: 50px;
+    margin-bottom: 150px;
 }
 
 .contact-inner {
@@ -857,6 +932,7 @@ nav a:last-child:hover {
     align-items: center;
     z-index: 5;
     margin: 0 auto;
+    position: relative;
 }
 
 .contact-box span {
@@ -970,7 +1046,7 @@ body.light .copied-toast {
 }  */
 
 
-.contact-box::after {
+/* .contact-box::after {
     content: "";
     display: block;
     position: absolute;
@@ -982,8 +1058,27 @@ body.light .copied-toast {
     background: linear-gradient(140deg, #ffe25e 7%, tomato 80%, #FFF7AF 100%);
     filter: blur(4px);
     z-index: -1;
+} */
+
+.contact-items img {
+    width: 100%;
 }
 
+.contact-items .globe {
+    position: absolute;
+    width: 23%;
+    top: 8%;
+    right: -8%;
+    transform: rotate(10deg);
+}
+
+.contact-items .name-tag {
+    position: absolute;
+    width: 20%;
+    bottom: 8%;
+    left: -4%;
+    transform: rotate(-7deg);
+}
 
 /* footer */
 
