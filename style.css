@@ -1,6 +1,7 @@
 body {
     background: #222;
-    transition: all 0.3s ;
+    transition: all 0.3s;
+    overflow-x: hidden;
 }
 
 .m-br {display: none;}
@@ -40,7 +41,7 @@ body.light .contact-box {
     color: #222;
     z-index: 5;
 }
-body.light .project .project-number h3 {color :#494949;}
+body.light .project .project-number h3, body.light .skill-title h2  {color :#494949;}
 body.light path {fill: #494949}
 body.light .dino path,
 body.light .line1 {stroke: #494949; fill: none;}
@@ -515,7 +516,7 @@ nav a:last-child:hover {
 }
 
 .skill-title {
-    padding-top: 150px;
+    padding-top: 100px;
 }
 
 .skill-title h2 {
@@ -684,7 +685,7 @@ nav a:last-child:hover {
     display: flex;
     color: #ffffffd5;
     justify-content: space-between;
-    gap: 16px;
+    gap: 32px;
     margin-bottom: 200px;
 }
 
